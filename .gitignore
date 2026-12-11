@@ -1,0 +1,15 @@
+# Internal design, raw generation sources, QA snapshots, and ops playbooks
+raw_assets/
+raw_assets_v3/
+qa/
+DESIGN_SPEC.md
+抖音爆款拍摄与发布文案包.md
+
+# Temp & logs
+*.log
+*.tmp
+*.pdb
+*.user
+.vs/
+obj/
+bin/
