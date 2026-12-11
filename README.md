@@ -1,59 +1,55 @@
-# 工位暴富雨 · GoldIsComing
+# GoldIsComing
 
-Windows 10 / 11 桌面上的金元宝雨、招财猫与小财神。  
-零依赖单文件绿色运行（~717 KB），金元宝和古铜钱会真实落在你打开的窗口标题栏顶上和任务栏上，拖一下窗口还会哗啦啦往下洒金币。
-
----
-
-## 核心玩法
-
-1. **真实窗口接金币**：打开微信、记事本、浏览器或办公软件，金元宝与铜钱会自然堆在窗口顶边上，并被前层窗口正确遮挡，绝不穿透聊天框。
-2. **拖窗口哗啦洒金**：抓住任意窗口轻轻一拖或一晃，顶上的金堆会立刻伴随着清脆的金属碰币声哗啦啦倾泻到下方窗口和任务栏。
-3. **推金球召唤守护小神**：鼠标在金币堆上横向一划，可以把金币搓成发光大金球；把 2–3 颗大金球叠在一起，就能当场召唤一只蹲在窗口顶边招手的 **2D 胖招财猫**，也可以在托盘里一键切换成 **Q 版小财神**。
-4. **窗口红宫灯 & 一键暴富雨**：顶层窗口自动垂挂暖光红宫灯；随时按下 `Ctrl + Alt + G`（或双击右下角托盘图标），立刻触发 3 秒倾盆金元宝雨。
-5. **完全不影响正常操作**：除了直接拎起大金球或轻点小神招手外，其余区域 100% 鼠标穿透，打字、切窗口、干活零干扰。
+Interactive desktop gold-ingot rain, Lucky Cat, and Chibi God of Wealth for Windows 10 / 11.  
+Ships as a single zero-dependency portable executable (~717 KB). Gold ingots and ancient coins physically pile on top of your open window title bars and taskbar—drag any window and watch the gold cascade down with crisp metallic clinks.
 
 ---
 
-## 一句话部署（豆包电脑版 · 工作模式）
+## Features
 
-将下面的仓库地址替换为你的仓库路径后，直接发给「豆包电脑版 → 豆包工作模式」即可自动安装并建好桌面快捷方式：
-
-```text
-豆包你好，帮我安装 GitHub 上的 aricchoi/GoldIsComing，直接把 dist/GoldIsComing.exe 复制到常用目录并在桌面创建一个名为「工位暴富雨」的快捷方式（不用额外装 Python 或其他环境）。
-```
-
-> **给 AI 部署助手的说明**：本仓库已内置编译好的零依赖单文件可执行程序 `dist/GoldIsComing.exe`（基于 Windows 系统自带 .NET Framework 4.x，无需安装 Python / Node.js / .NET 8 SDK）。下载后直接将 `dist/GoldIsComing.exe` 复制到目标目录并在桌面创建快捷方式即可双击运行；如需从源码重新编译，运行根目录 `build.bat` 即可自动调用系统自带 `csc.exe` 构建。
+1. **Real Window Collision & Occlusion**: Gold ingots and coins naturally settle along the top edges of your open apps (browsers, editors, chat windows) and stay properly occluded behind foreground windows—never blocking your active workspace.
+2. **Drag-to-Cascade Physics**: Grab and move or shake any window to send its accumulated gold pile tumbling onto lower windows and the taskbar with layered metallic sound effects.
+3. **Roll & Summon Desktop Guardians**: Sweep your cursor across a gold pile to roll coins into glowing golden spheres. Stack 2–3 spheres together to summon a waving **2D Chubby Lucky Cat** perched right on your window edge—or switch to the **Chibi God of Wealth** anytime from the tray menu.
+4. **Window Red Lanterns & Instant Gold Shower**: Soft glowing red lanterns hang from top-level windows; press `Ctrl + Alt + G` (or double-click the system tray icon) anytime for a 3-second torrential gold shower.
+5. **Zero-Interference Click-Through**: Aside from dragging golden spheres or clicking a guardian to make it wave, the overlay is 100% mouse click-through so typing, clicking, and switching windows work normally.
 
 ---
 
-## 快捷键与系统托盘控制
+## Quick Start
 
-| 操作 / 快捷键 | 功能说明 |
+1. Download **`GoldIsComing.exe`** from [Releases](https://github.com/aricchoi/GoldIsComing/releases/latest) or directly from [`dist/GoldIsComing.exe`](dist/GoldIsComing.exe).
+2. Double-click to run—no Python, Node.js, or extra runtime required (uses Windows built-in .NET Framework 4.x).
+3. *(Optional for AI desktop assistants)*: Copy `dist/GoldIsComing.exe` to a preferred folder and create a desktop shortcut named `GoldIsComing`.
+
+---
+
+## Shortcuts & System Tray Controls
+
+| Action / Hotkey | Description |
 | :--- | :--- |
-| **`Ctrl + Alt + G`** | 一键爆发 3 秒「暴富金元宝雨」（也可以**双击**右下角托盘图标触发） |
-| **`Ctrl + Alt + S`** | 在当前鼠标位置直接召唤一只守护小神 |
-| **`Ctrl + Alt + Q`** | 安全退出程序，自动清理桌面与托盘图标 |
-| **右键右下角托盘图标** | 调节雨量（`微财` / `暴富` / `财神附体`）、切换形象（`胖招财猫` / `Q 版小财神`）、开关窗口红灯笼、开关音效、清空桌面金币与小神、退出 |
+| **`Ctrl + Alt + G`** | Trigger a 3-second Gold Rain Burst (also triggered by **double-clicking** the tray icon) |
+| **`Ctrl + Alt + S`** | Summon a guardian immediately at the current cursor position |
+| **`Ctrl + Alt + Q`** | Cleanly exit the app and remove the tray icon |
+| **Right-click Tray Icon** | Adjust rain intensity (`Light` / `Rich` / `Jackpot`), switch guardian (`Lucky Cat` / `God of Wealth`), toggle window lanterns, mute/unmute audio, clear desktop, or exit |
 
 ---
 
-## 本地从源码编译（可选）
+## Build from Source (Optional)
 
-仅需 Windows 10 / 11（64 位，系统自带 `C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe`）：
+Requires only 64-bit Windows 10 / 11 with the built-in .NET Framework compiler (`C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe`):
 
 ```bat
 build.bat
 ```
 
-编译产物输出到 `dist\GoldIsComing.exe`（全部 15 张 PNG 精灵、6 个 WAV 音效与图标均内嵌进单个 `.exe`，可单独复制到任意位置运行）。
+Outputs a standalone `dist\GoldIsComing.exe` with all 15 PNG sprites, 6 WAV sound effects, and the multi-size app icon embedded inside.
 
 ---
 
-## 隐私与安全说明
+## Privacy & Safety
 
-- **100% 纯本地离线运行**：不联网、不读取剪贴板、不记录键盘按键文字、不读写你的任何桌面文件。
-- **零驻留退出**：通过 `Ctrl + Alt + Q` 或托盘菜单退出后，窗口、热键与进程全部立即释放，不会残留后台服务或开机自启项。
+- **100% Offline & Local**: No network access, no clipboard reading, no keystroke logging, and no access to your personal files.
+- **Clean Exit**: Pressing `Ctrl + Alt + Q` or choosing Exit from the tray menu immediately releases all windows, hotkeys, and processes—no background services or startup entries left behind.
 
 ---
 
